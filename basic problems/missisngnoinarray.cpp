@@ -22,7 +22,8 @@ int main()
     {
         ans = ans + i ;
     }
-    cout<<"this is missing number : "<< ans - sum << endl;
+    cout<<"This is missing number : ";
+    cout <<ans-sum<<endl;
     return 0 ;
     
 }
