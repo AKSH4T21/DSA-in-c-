@@ -13,7 +13,6 @@ int power( int n)
             n /= 2;
         }
     }
-    cout<< n << endl ;
     return 1;
 
 }
