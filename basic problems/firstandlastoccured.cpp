@@ -22,13 +22,17 @@ using namespace std;
             j = mid-1;
         }
     }
+    return first;
+}
+
+
 
 
      int lastoccurence(int arr[] , int n , int key)
      {
 
      
-        int i = 0,j = n-1 , int last =-1;
+        int i = 0, j = n -1 , last =-1;
         
         // for last occurence
         while(i<=j)
@@ -48,8 +52,8 @@ using namespace std;
             j = mid-1;
         }
     }
+    return last;
 }
-
 
 
 
@@ -59,11 +63,10 @@ using namespace std;
     int n = 8;
     int key = 3;
 
-    cout<<"this is the first time key element is in observation : "<<first<<" " << endl ;
-    cout<< " this is last time the key element observed: "<<last<<" ";
+    cout<<"this is the first time key element is in observation : "<<firstoccurrence(arr,n,key)<<" " << endl ;
+    cout<< " this is last time the key element observed: "<<lastoccurence(arr,n,key)<<" ";
 
+    return 0;
     }
     
 
-    return 0 ;
-}
